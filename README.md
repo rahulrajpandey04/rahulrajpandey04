@@ -13,8 +13,14 @@ Hi, I'm Rahul Raj Pandey 👋
 
 ## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,python,java" />
+### ✅ Currently Know
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,c,python" />
+</p>
+
+### 📚 Currently Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=js,java" />
 </p>
 
 🚀 Current Focus
