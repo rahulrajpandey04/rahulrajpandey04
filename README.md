@@ -11,14 +11,11 @@ Hi, I'm Rahul Raj Pandey 👋
 - 🎯 Working towards becoming a Full Stack Developer.
 - 📚 Always ready to learn new technologies.
 
-🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-- HTML
-- CSS
-- C
-- Python
-- Java (Learning)
-- JavaScript (Learning)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,c,python,java" />
+</p>
 
 🚀 Current Focus
 
